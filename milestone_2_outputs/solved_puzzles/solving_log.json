@@ -1,0 +1,668 @@
+{
+    "timestamp": "2025-12-11T17:43:49.146951",
+    "total_puzzles": 110,
+    "solved_correctly": 0,
+    "failed": [],
+    "results": [
+        {
+            "image": "0.jpg",
+            "output": "solved_0.jpg",
+            "edges_matched": 0.8316424966170091,
+            "validation_score": null
+        },
+        {
+            "image": "1.jpg",
+            "output": "solved_1.jpg",
+            "edges_matched": 0.8765368096165642,
+            "validation_score": null
+        },
+        {
+            "image": "10.jpg",
+            "output": "solved_10.jpg",
+            "edges_matched": 0.9908018619921865,
+            "validation_score": null
+        },
+        {
+            "image": "100.jpg",
+            "output": "solved_100.jpg",
+            "edges_matched": 0.8993662911401661,
+            "validation_score": null
+        },
+        {
+            "image": "101.jpg",
+            "output": "solved_101.jpg",
+            "edges_matched": 0.8064521154648127,
+            "validation_score": null
+        },
+        {
+            "image": "102.jpg",
+            "output": "solved_102.jpg",
+            "edges_matched": 0.7927103060877891,
+            "validation_score": null
+        },
+        {
+            "image": "103.jpg",
+            "output": "solved_103.jpg",
+            "edges_matched": 0.7987371294142954,
+            "validation_score": null
+        },
+        {
+            "image": "104.jpg",
+            "output": "solved_104.jpg",
+            "edges_matched": 0.8223049749562944,
+            "validation_score": null
+        },
+        {
+            "image": "105.jpg",
+            "output": "solved_105.jpg",
+            "edges_matched": 0.8576777050357114,
+            "validation_score": null
+        },
+        {
+            "image": "106.jpg",
+            "output": "solved_106.jpg",
+            "edges_matched": 0.7274639855736429,
+            "validation_score": null
+        },
+        {
+            "image": "107.jpg",
+            "output": "solved_107.jpg",
+            "edges_matched": 0.5392995834810342,
+            "validation_score": null
+        },
+        {
+            "image": "108.jpg",
+            "output": "solved_108.jpg",
+            "edges_matched": 0.9067643981302502,
+            "validation_score": null
+        },
+        {
+            "image": "109.jpg",
+            "output": "solved_109.jpg",
+            "edges_matched": 0.7288158738465058,
+            "validation_score": null
+        },
+        {
+            "image": "11.jpg",
+            "output": "solved_11.jpg",
+            "edges_matched": 0.8450585900329699,
+            "validation_score": null
+        },
+        {
+            "image": "12.jpg",
+            "output": "solved_12.jpg",
+            "edges_matched": 0.8881500456872142,
+            "validation_score": null
+        },
+        {
+            "image": "13.jpg",
+            "output": "solved_13.jpg",
+            "edges_matched": 0.9353456056831779,
+            "validation_score": null
+        },
+        {
+            "image": "14.jpg",
+            "output": "solved_14.jpg",
+            "edges_matched": 0.7768894026665182,
+            "validation_score": null
+        },
+        {
+            "image": "15.jpg",
+            "output": "solved_15.jpg",
+            "edges_matched": 0.8327325079831198,
+            "validation_score": null
+        },
+        {
+            "image": "16.jpg",
+            "output": "solved_16.jpg",
+            "edges_matched": 0.9584304738536278,
+            "validation_score": null
+        },
+        {
+            "image": "17.jpg",
+            "output": "solved_17.jpg",
+            "edges_matched": 0.92858426470258,
+            "validation_score": null
+        },
+        {
+            "image": "18.jpg",
+            "output": "solved_18.jpg",
+            "edges_matched": 0.9742868908948044,
+            "validation_score": null
+        },
+        {
+            "image": "19.jpg",
+            "output": "solved_19.jpg",
+            "edges_matched": 0.8806975523243247,
+            "validation_score": null
+        },
+        {
+            "image": "2.jpg",
+            "output": "solved_2.jpg",
+            "edges_matched": 0.9729610697727852,
+            "validation_score": null
+        },
+        {
+            "image": "20.jpg",
+            "output": "solved_20.jpg",
+            "edges_matched": 0.9581407994883973,
+            "validation_score": null
+        },
+        {
+            "image": "21.jpg",
+            "output": "solved_21.jpg",
+            "edges_matched": 0.9065973367652306,
+            "validation_score": null
+        },
+        {
+            "image": "22.jpg",
+            "output": "solved_22.jpg",
+            "edges_matched": 0.8662975047933505,
+            "validation_score": null
+        },
+        {
+            "image": "23.jpg",
+            "output": "solved_23.jpg",
+            "edges_matched": 0.6811762396242441,
+            "validation_score": null
+        },
+        {
+            "image": "24.jpg",
+            "output": "solved_24.jpg",
+            "edges_matched": 0.9809989943299403,
+            "validation_score": null
+        },
+        {
+            "image": "25.jpg",
+            "output": "solved_25.jpg",
+            "edges_matched": 0.9624209349221847,
+            "validation_score": null
+        },
+        {
+            "image": "26.jpg",
+            "output": "solved_26.jpg",
+            "edges_matched": 0.9975576961952873,
+            "validation_score": null
+        },
+        {
+            "image": "27.jpg",
+            "output": "solved_27.jpg",
+            "edges_matched": 0.872256329606115,
+            "validation_score": null
+        },
+        {
+            "image": "28.jpg",
+            "output": "solved_28.jpg",
+            "edges_matched": 0.7081419631001173,
+            "validation_score": null
+        },
+        {
+            "image": "29.jpg",
+            "output": "solved_29.jpg",
+            "edges_matched": 0.8987397595540768,
+            "validation_score": null
+        },
+        {
+            "image": "3.jpg",
+            "output": "solved_3.jpg",
+            "edges_matched": 0.799403343301855,
+            "validation_score": null
+        },
+        {
+            "image": "30.jpg",
+            "output": "solved_30.jpg",
+            "edges_matched": 0.990194839603259,
+            "validation_score": null
+        },
+        {
+            "image": "31.jpg",
+            "output": "solved_31.jpg",
+            "edges_matched": 0.999991917807829,
+            "validation_score": null
+        },
+        {
+            "image": "32.jpg",
+            "output": "solved_32.jpg",
+            "edges_matched": 0.896899111432623,
+            "validation_score": null
+        },
+        {
+            "image": "33.jpg",
+            "output": "solved_33.jpg",
+            "edges_matched": 0.8582857060933777,
+            "validation_score": null
+        },
+        {
+            "image": "34.jpg",
+            "output": "solved_34.jpg",
+            "edges_matched": 0.8055636092713876,
+            "validation_score": null
+        },
+        {
+            "image": "35.jpg",
+            "output": "solved_35.jpg",
+            "edges_matched": 0.6812975404317076,
+            "validation_score": null
+        },
+        {
+            "image": "36.jpg",
+            "output": "solved_36.jpg",
+            "edges_matched": 0.9164964062123976,
+            "validation_score": null
+        },
+        {
+            "image": "37.jpg",
+            "output": "solved_37.jpg",
+            "edges_matched": 0.9665031943139394,
+            "validation_score": null
+        },
+        {
+            "image": "38.jpg",
+            "output": "solved_38.jpg",
+            "edges_matched": 0.8742152058697511,
+            "validation_score": null
+        },
+        {
+            "image": "39.jpg",
+            "output": "solved_39.jpg",
+            "edges_matched": 0.8145571500313679,
+            "validation_score": null
+        },
+        {
+            "image": "4.jpg",
+            "output": "solved_4.jpg",
+            "edges_matched": 0.8415610514700494,
+            "validation_score": null
+        },
+        {
+            "image": "40.jpg",
+            "output": "solved_40.jpg",
+            "edges_matched": 0.9594342306169247,
+            "validation_score": null
+        },
+        {
+            "image": "41.jpg",
+            "output": "solved_41.jpg",
+            "edges_matched": 0.9492960879975443,
+            "validation_score": null
+        },
+        {
+            "image": "42.jpg",
+            "output": "solved_42.jpg",
+            "edges_matched": 0.9963761644902478,
+            "validation_score": null
+        },
+        {
+            "image": "43.jpg",
+            "output": "solved_43.jpg",
+            "edges_matched": 0.9058087336701252,
+            "validation_score": null
+        },
+        {
+            "image": "44.jpg",
+            "output": "solved_44.jpg",
+            "edges_matched": 0.8847027183101448,
+            "validation_score": null
+        },
+        {
+            "image": "45.jpg",
+            "output": "solved_45.jpg",
+            "edges_matched": 0.9159593904001648,
+            "validation_score": null
+        },
+        {
+            "image": "46.jpg",
+            "output": "solved_46.jpg",
+            "edges_matched": 0.9590231858241839,
+            "validation_score": null
+        },
+        {
+            "image": "47.jpg",
+            "output": "solved_47.jpg",
+            "edges_matched": 0.9111881116883472,
+            "validation_score": null
+        },
+        {
+            "image": "48.jpg",
+            "output": "solved_48.jpg",
+            "edges_matched": 0.8702293005029035,
+            "validation_score": null
+        },
+        {
+            "image": "49.jpg",
+            "output": "solved_49.jpg",
+            "edges_matched": 0.6822909332828905,
+            "validation_score": null
+        },
+        {
+            "image": "5.jpg",
+            "output": "solved_5.jpg",
+            "edges_matched": 0.7659511327044353,
+            "validation_score": null
+        },
+        {
+            "image": "50.jpg",
+            "output": "solved_50.jpg",
+            "edges_matched": 0.9105415460440316,
+            "validation_score": null
+        },
+        {
+            "image": "51.jpg",
+            "output": "solved_51.jpg",
+            "edges_matched": 0.7787088261664894,
+            "validation_score": null
+        },
+        {
+            "image": "52.jpg",
+            "output": "solved_52.jpg",
+            "edges_matched": 0.8885335750229789,
+            "validation_score": null
+        },
+        {
+            "image": "53.jpg",
+            "output": "solved_53.jpg",
+            "edges_matched": 0.9120985129060454,
+            "validation_score": null
+        },
+        {
+            "image": "54.jpg",
+            "output": "solved_54.jpg",
+            "edges_matched": 0.8912406630589969,
+            "validation_score": null
+        },
+        {
+            "image": "55.jpg",
+            "output": "solved_55.jpg",
+            "edges_matched": 0.8181367601991367,
+            "validation_score": null
+        },
+        {
+            "image": "56.jpg",
+            "output": "solved_56.jpg",
+            "edges_matched": 0.9204930718982922,
+            "validation_score": null
+        },
+        {
+            "image": "57.jpg",
+            "output": "solved_57.jpg",
+            "edges_matched": 0.8249924024172205,
+            "validation_score": null
+        },
+        {
+            "image": "58.jpg",
+            "output": "solved_58.jpg",
+            "edges_matched": 0.910891147235802,
+            "validation_score": null
+        },
+        {
+            "image": "59.jpg",
+            "output": "solved_59.jpg",
+            "edges_matched": 0.8361421236554054,
+            "validation_score": null
+        },
+        {
+            "image": "6.jpg",
+            "output": "solved_6.jpg",
+            "edges_matched": 0.9890168783276336,
+            "validation_score": null
+        },
+        {
+            "image": "60.jpg",
+            "output": "solved_60.jpg",
+            "edges_matched": 0.8238914494215044,
+            "validation_score": null
+        },
+        {
+            "image": "61.jpg",
+            "output": "solved_61.jpg",
+            "edges_matched": 0.7914985454978738,
+            "validation_score": null
+        },
+        {
+            "image": "62.jpg",
+            "output": "solved_62.jpg",
+            "edges_matched": 0.9087935472145813,
+            "validation_score": null
+        },
+        {
+            "image": "63.jpg",
+            "output": "solved_63.jpg",
+            "edges_matched": 0.9285599268059618,
+            "validation_score": null
+        },
+        {
+            "image": "64.jpg",
+            "output": "solved_64.jpg",
+            "edges_matched": 0.9308289145648272,
+            "validation_score": null
+        },
+        {
+            "image": "65.jpg",
+            "output": "solved_65.jpg",
+            "edges_matched": 0.9119535255375376,
+            "validation_score": null
+        },
+        {
+            "image": "66.jpg",
+            "output": "solved_66.jpg",
+            "edges_matched": 0.8895788255454289,
+            "validation_score": null
+        },
+        {
+            "image": "67.jpg",
+            "output": "solved_67.jpg",
+            "edges_matched": 0.9602639563789455,
+            "validation_score": null
+        },
+        {
+            "image": "68.jpg",
+            "output": "solved_68.jpg",
+            "edges_matched": 0.9269033851300983,
+            "validation_score": null
+        },
+        {
+            "image": "69.jpg",
+            "output": "solved_69.jpg",
+            "edges_matched": 0.9075361692822186,
+            "validation_score": null
+        },
+        {
+            "image": "7.jpg",
+            "output": "solved_7.jpg",
+            "edges_matched": 0.8060957976247379,
+            "validation_score": null
+        },
+        {
+            "image": "70.jpg",
+            "output": "solved_70.jpg",
+            "edges_matched": 0.8997361857404125,
+            "validation_score": null
+        },
+        {
+            "image": "71.jpg",
+            "output": "solved_71.jpg",
+            "edges_matched": 0.8440320140057018,
+            "validation_score": null
+        },
+        {
+            "image": "72.jpg",
+            "output": "solved_72.jpg",
+            "edges_matched": 0.746556018259586,
+            "validation_score": null
+        },
+        {
+            "image": "73.jpg",
+            "output": "solved_73.jpg",
+            "edges_matched": 0.897830871837882,
+            "validation_score": null
+        },
+        {
+            "image": "74.jpg",
+            "output": "solved_74.jpg",
+            "edges_matched": 0.7605913310008678,
+            "validation_score": null
+        },
+        {
+            "image": "75.jpg",
+            "output": "solved_75.jpg",
+            "edges_matched": 0.835264549696747,
+            "validation_score": null
+        },
+        {
+            "image": "76.jpg",
+            "output": "solved_76.jpg",
+            "edges_matched": 0.6923456794727256,
+            "validation_score": null
+        },
+        {
+            "image": "77.jpg",
+            "output": "solved_77.jpg",
+            "edges_matched": 0.914335097329483,
+            "validation_score": null
+        },
+        {
+            "image": "78.jpg",
+            "output": "solved_78.jpg",
+            "edges_matched": 0.8947814298511743,
+            "validation_score": null
+        },
+        {
+            "image": "79.jpg",
+            "output": "solved_79.jpg",
+            "edges_matched": 0.9698379666796724,
+            "validation_score": null
+        },
+        {
+            "image": "8.jpg",
+            "output": "solved_8.jpg",
+            "edges_matched": 0.8958870685148536,
+            "validation_score": null
+        },
+        {
+            "image": "80.jpg",
+            "output": "solved_80.jpg",
+            "edges_matched": 0.9453199177598846,
+            "validation_score": null
+        },
+        {
+            "image": "81.jpg",
+            "output": "solved_81.jpg",
+            "edges_matched": 0.9445940910493605,
+            "validation_score": null
+        },
+        {
+            "image": "82.jpg",
+            "output": "solved_82.jpg",
+            "edges_matched": 0.8757025672875264,
+            "validation_score": null
+        },
+        {
+            "image": "83.jpg",
+            "output": "solved_83.jpg",
+            "edges_matched": 0.6173029957974167,
+            "validation_score": null
+        },
+        {
+            "image": "84.jpg",
+            "output": "solved_84.jpg",
+            "edges_matched": 0.9409909268757388,
+            "validation_score": null
+        },
+        {
+            "image": "85.jpg",
+            "output": "solved_85.jpg",
+            "edges_matched": 0.8476417574419196,
+            "validation_score": null
+        },
+        {
+            "image": "86.jpg",
+            "output": "solved_86.jpg",
+            "edges_matched": 0.8957607732667391,
+            "validation_score": null
+        },
+        {
+            "image": "87.jpg",
+            "output": "solved_87.jpg",
+            "edges_matched": 0.9723234531320329,
+            "validation_score": null
+        },
+        {
+            "image": "88.jpg",
+            "output": "solved_88.jpg",
+            "edges_matched": 0.819900974859878,
+            "validation_score": null
+        },
+        {
+            "image": "89.jpg",
+            "output": "solved_89.jpg",
+            "edges_matched": 0.9714462253180159,
+            "validation_score": null
+        },
+        {
+            "image": "9.jpg",
+            "output": "solved_9.jpg",
+            "edges_matched": 0.8342914806126493,
+            "validation_score": null
+        },
+        {
+            "image": "90.jpg",
+            "output": "solved_90.jpg",
+            "edges_matched": 0.8893421304885019,
+            "validation_score": null
+        },
+        {
+            "image": "91.jpg",
+            "output": "solved_91.jpg",
+            "edges_matched": 0.7933177467449777,
+            "validation_score": null
+        },
+        {
+            "image": "92.jpg",
+            "output": "solved_92.jpg",
+            "edges_matched": 0.9563301656172424,
+            "validation_score": null
+        },
+        {
+            "image": "93.jpg",
+            "output": "solved_93.jpg",
+            "edges_matched": 0.8534200747381917,
+            "validation_score": null
+        },
+        {
+            "image": "94.jpg",
+            "output": "solved_94.jpg",
+            "edges_matched": 0.9394810153794754,
+            "validation_score": null
+        },
+        {
+            "image": "95.jpg",
+            "output": "solved_95.jpg",
+            "edges_matched": 0.9304415056020408,
+            "validation_score": null
+        },
+        {
+            "image": "96.jpg",
+            "output": "solved_96.jpg",
+            "edges_matched": 0.8086451325080855,
+            "validation_score": null
+        },
+        {
+            "image": "97.jpg",
+            "output": "solved_97.jpg",
+            "edges_matched": 0.9112655152351979,
+            "validation_score": null
+        },
+        {
+            "image": "98.jpg",
+            "output": "solved_98.jpg",
+            "edges_matched": 0.9409339747977872,
+            "validation_score": null
+        },
+        {
+            "image": "99.jpg",
+            "output": "solved_99.jpg",
+            "edges_matched": 0.7631409085205214,
+            "validation_score": null
+        }
+    ]
+}

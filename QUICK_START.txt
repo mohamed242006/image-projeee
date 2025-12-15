@@ -1,0 +1,201 @@
+# 🚀 QUICK REFERENCE - How to Run Puzzles
+
+## TL;DR (Too Long; Didn't Read)
+
+### Run puzzle_2x2:
+```powershell
+cd C:\Users\Mohamed Amir\Downloads\new-image-project
+python run_complete_project.py
+```
+
+### Run puzzle_4x4:
+```powershell
+cd C:\Users\Mohamed Amir\Downloads\new-image-project
+python milestone_2_solver_4x4.py
+```
+
+### Run puzzle_8x8:
+```powershell
+cd C:\Users\Mohamed Amir\Downloads\new-image-project
+python milestone_1_8x8.py
+python milestone_2_solver_8x8.py
+```
+
+### Run ALL puzzles at once:
+```powershell
+cd C:\Users\Mohamed Amir\Downloads\new-image-project
+python run_all.py
+```
+
+---
+
+## Detailed Commands
+
+| Puzzle | Command | What it Does | Output |
+|--------|---------|------|--------|
+| **2×2** | `python run_complete_project.py` | Preprocesses + Solves | `solved_puzzles/` |
+| **4×4** | `python milestone_2_solver_4x4.py` | Solves only | `solved_4/` |
+| **8×8** | `python milestone_1_8x8.py` | Preprocessing | `puzzle_8x8_enhanced/` |
+| **8×8** | `python milestone_2_solver_8x8.py` | Solving | `solved_8/` |
+| **ALL** | `python run_all.py` | Interactive menu | All above |
+
+---
+
+## Step-by-Step: puzzle_2x2
+
+1. Open PowerShell
+2. Navigate to project:
+   ```powershell
+   cd C:\Users\Mohamed Amir\Downloads\new-image-project
+   ```
+3. Run:
+   ```powershell
+   python run_complete_project.py
+   ```
+4. Wait for completion (30-60 seconds)
+5. Check results in: `milestone_2_outputs/solved_puzzles/`
+
+---
+
+## Step-by-Step: puzzle_4x4
+
+1. Open PowerShell
+2. Navigate to project:
+   ```powershell
+   cd C:\Users\Mohamed Amir\Downloads\new-image-project
+   ```
+3. Run:
+   ```powershell
+   python milestone_2_solver_4x4.py
+   ```
+4. Wait for completion (2-3 minutes)
+5. Check results in: `milestone_2_outputs/solved_4/`
+
+---
+
+## Step-by-Step: puzzle_8x8 (Complete)
+
+1. Open PowerShell
+2. Navigate to project:
+   ```powershell
+   cd C:\Users\Mohamed Amir\Downloads\new-image-project
+   ```
+3. Run preprocessing:
+   ```powershell
+   python milestone_1_8x8.py
+   ```
+4. Wait for completion (1-2 minutes)
+5. Run solver:
+   ```powershell
+   python milestone_2_solver_8x8.py
+   ```
+6. Wait for completion (3-5 minutes)
+7. Check results in: `milestone_2_outputs/solved_8/`
+
+---
+
+## File Locations After Running
+
+### Input Datasets (Read-Only)
+```
+C:\Users\Mohamed Amir\Downloads\Gravity Falls\
+├── puzzle_2x2\        ← 110 scrambled 2×2 puzzles
+├── puzzle_4x4\        ← 110 scrambled 4×4 puzzles  
+├── puzzle_8x8\        ← 110 scrambled 8×8 puzzles
+└── correct\           ← 110 correct reference images
+```
+
+### Output Folders (Generated)
+```
+C:\Users\Mohamed Amir\Downloads\new-image-project\
+├── milestone_1_outputs\
+│   ├── puzzle_2x2_enhanced\    ← 2×2 preprocessed images
+│   ├── puzzle_2x2_contours\    ← 2×2 contour visualizations
+│   ├── puzzle_2x2_segmented\   ← 2×2 individual pieces
+│   ├── puzzle_8x8_enhanced\    ← 8×8 preprocessed images
+│   ├── puzzle_8x8_contours\    ← 8×8 contour visualizations
+│   └── puzzle_8x8_segmented\   ← 8×8 individual pieces
+└── milestone_2_outputs\
+    ├── solved_puzzles\        ← ✅ 110 SOLVED 2×2 PUZZLES
+    ├── solved_4\              ← ✅ 110 SOLVED 4×4 PUZZLES
+    └── solved_8\              ← ✅ 110 SOLVED 8×8 PUZZLES
+```
+
+---
+
+## What Each Script Does
+
+### `run_complete_project.py` (puzzle_2x2)
+- ✅ Loads 110 puzzle_2x2 images
+- ✅ Applies 9 preprocessing techniques (Milestone 1)
+- ✅ Solves puzzles using brute-force algorithm (Milestone 2)
+- ✅ Saves solved images
+- ⏱️ Time: ~30-60 seconds
+
+### `milestone_2_solver_4x4.py` (puzzle_4x4)
+- ✅ Loads 110 puzzle_4x4 images
+- ✅ Matches pieces with reference using Hungarian algorithm
+- ✅ Saves solved images
+- ⏱️ Time: ~2-3 minutes
+
+### `milestone_1_8x8.py` (puzzle_8x8 - Preprocessing)
+- ✅ Applies 7 enhancement techniques
+- ✅ Extracts contours and segments pieces
+- ✅ Saves preprocessed outputs
+- ⏱️ Time: ~1-2 minutes
+
+### `milestone_2_solver_8x8.py` (puzzle_8x8 - Solving)
+- ✅ Matches pieces with reference images
+- ✅ Uses Hungarian algorithm for arrangement
+- ✅ Saves solved images
+- ⏱️ Time: ~3-5 minutes
+
+### `run_all.py` (Master Control)
+- 🎮 Interactive menu
+- 🔄 Run any single puzzle or all at once
+- 📊 Summary report at the end
+
+---
+
+## Expected Output
+
+Each puzzle folder will contain **110 solved images**:
+- `solved_0.jpg` (first puzzle)
+- `solved_1.jpg` (second puzzle)
+- ...
+- `solved_109.jpg` (last puzzle)
+
+---
+
+## Troubleshooting
+
+### "ModuleNotFoundError: No module named 'cv2'"
+```powershell
+pip install opencv-python numpy scipy matplotlib
+```
+
+### "FileNotFoundError: puzzle_8x8"
+Make sure the dataset exists:
+```powershell
+Test-Path "C:\Users\Mohamed Amir\Downloads\Gravity Falls\puzzle_8x8"
+```
+
+### Scripts run but produce no output
+Check console output carefully - scripts print progress messages
+
+### Want to run just one or two specific puzzles?
+Use `run_all.py` for interactive menu, or run individual scripts directly
+
+---
+
+## Success Indicators
+
+✅ You'll see:
+- Progress messages like `[1/110] SOLVED: image.jpg`
+- Final summary showing "Success Rate: 100%"
+- Total time elapsed
+- Output folder locations
+
+---
+
+**That's it! You're ready to solve puzzles! 🧩**
